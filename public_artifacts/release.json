@@ -1,0 +1,14 @@
+{
+  "approval": "public_research_release",
+  "data_origin": "verified_real_cohort",
+  "evaluation": {
+    "path": "aggregate_metrics.json",
+    "sha256": "7efff1432b9ef7c3afeb15ce887f827f9b638c77e6547e3aedb001134518d456"
+  },
+  "provenance": {
+    "archive_sha256": "488395d77a9c9d44309a4b0da9ccaa0a17c88cf9e31e3e9c68ee321c3b10789a",
+    "audit_sha256": "2776793db5a0f164793ea0d6d8b37798eabdeef38772fb08f54a22f254287883",
+    "split_sha256": "0962e5be53f7d908a64fd7f54a361900aeb66cee409c339575195a8176ac2c65"
+  },
+  "schema_version": 1
+}
